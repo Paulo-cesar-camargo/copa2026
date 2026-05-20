@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Álbum Copa do Mundo 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="header">
+        <h1>🏆 ÁLBUM COPA DO MUNDO 2026</h1>
+        <h4 class="filha">Álbum de Figurinhas de Gabrielly Rocha Camargo e Amigos</h4>
+        <p>Canadá • México • EUA | 48 Seleções</p>
+    </div>
+
+    <div class="container">
+        <div class="tabs">
+            <button class="tab-btn active" onclick="showSection('groups')">📋 Grupos</button>
+            <button class="tab-btn" onclick="showSection('album')">📒 Meu Álbum</button>
+            <button class="tab-btn" onclick="showSection('schedule')">📅 Calendário</button>
+            <button class="tab-btn" onclick="showSection('standings')">📊 Classificação</button>
+        </div>
+
+        <!-- Seção de Grupos -->
+        <div id="groups" class="section active">
+            <div class="stats-bar">
+                <div class="stat-item">
+                    <div class="stat-value" id="totalTeams">48</div>
+                    <div class="stat-label">Times</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value" id="totalGroups">12</div>
+                    <div class="stat-label">Grupos</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value" id="filledCards">0</div>
+                    <div class="stat-label">Figurinhas</div>
+                </div>
+            </div>
+            <div class="groups-container" id="groupsContainer"></div>
+        </div>
+
+        <!-- Seção do Álbum -->
+        <div id="album" class="section">
+            <div class="group-header" id="selectedTeamHeader" style="display:none; margin-bottom:20px;"></div>
+            <div class="players-grid" id="playersGrid"></div>
+        </div>
+
+        <!-- Seção de Calendário -->
+        <div id="schedule" class="section">
+            <div class="matches-container" id="matchesContainer"></div>
+        </div>
+
+        <!-- Seção de Classificação -->
+        <div id="standings" class="section">
+            <div class="groups-container" id="standingsContainer"></div>
+        </div>
+    </div>
+
+    <!-- Modal de Upload -->
+    <div class="modal" id="uploadModal">
+        <div class="modal-content">
+            <h2>Adicionar Figurinha</h2>
+            <div id="uploadPreview"></div>
+            <input type="file" id="fileInput" class="file-input" accept="image/*" onchange="previewImage(event)">
+            <label for="fileInput" class="upload-btn">📷 Escolher Imagem</label>
+            <div class="modal-buttons">
+                <button class="btn btn-save" onclick="saveSticker()">Salvar</button>
+                <button class="btn btn-cancel" onclick="closeModal()">Cancelar</button>
+            </div>
+        </div>
+    </div>
+<script src="script.js"></script>
+<footer>
+    <div class="header">
+        <h1>🏆 ÁLBUM COPA DO MUNDO 2026</h1>
+        <p>Canadá • México • EUA | 48 Seleções</p>
+    </div>
+</footer>
+</body>
+</html>
