@@ -18,7 +18,7 @@
                 { name: 'Brasil', flag: '🇧🇷', points: 0, played: 0, won: 0, drawn: 0, lost: 0, gf: 0, ga: 0 },
                 { name: 'Inglaterra', flag: '🏴󠁧󠁢󠁥󠁮󠁧󠁿', points: 0, played: 0, won: 0, drawn: 0, lost: 0, gf: 0, ga: 0 },
                 { name: 'Jamaica', flag: '🇯🇲', points: 0, played: 0, won: 0, drawn: 0, lost: 0, gf: 0, ga: 0 },
-                { name: 'Zâmbia', flag: '🇿🇲', points: 0, played: 0, won: 0, drawn: 0, lost: 0, gf: 0, ga: 0 }
+                {name: 'Zâmbia', flag: '🇿🇲', points: 0, played: 0, won: 0, drawn: 0, lost: 0, gf: 0, ga: 0 }
             ]},
             'D': { teams: [
                 { name: 'Estados Unidos', flag: '🇺🇸', points: 0, played: 0, won: 0, drawn: 0, lost: 0, gf: 0, ga: 0 },
